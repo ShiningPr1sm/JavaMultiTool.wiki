@@ -31,7 +31,7 @@ This app can replace five browser tabs with a single program, giving you the abi
 - [[Achievements Panel]]
 - [[Notifications Panel]]
 ---
-- [[Contributing]]
+- [Contributing](https://github.com/ShiningPr1sm/JavaMultiTool?tab=contributing-ov-file)
 
 ## 🔗 Links
 - [Releases](https://github.com/ShiningPr1sm/JavaMultiTool/releases)
