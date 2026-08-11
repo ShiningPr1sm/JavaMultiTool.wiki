@@ -10,7 +10,7 @@
 
 **Q:** Why is registration necessary if there's no data stored on the server and everything is stored locally?
 
-**A:** Это нужно для того чтобы:
+**A:** This is necessary in order to:
 1. Separate the data if multiple people are using the app on the same computer.
 2. When I was building the login system, I was just starting to learn about databases it was interesting to see how it worked in practice. That's how it stayed in the project.
 
