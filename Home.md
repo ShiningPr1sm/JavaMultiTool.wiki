@@ -12,21 +12,22 @@ This app can replace five browser tabs with a single program, giving you the abi
 - [[FAQ]]
 ---
 - [[Photo & Video Panel]]
-  - Media Downloader
-  - File Organizer
-  - Image Tools
+  - [[Media Downloader]]
+  - [[File Organizer]]
+  - [[Image Tools]]
 - [[Math Panel]]
-  - Unit Converter
+  - [[Unit Converter]]
 - [[Text Panel]]
-  - Find & Replace
+  - [[Find & Replace]]
 - [[Time Panel]]
-  - Workflow
-  - Birthday Tracker
+  - [[Workflow]]
+  - [[Birthday Tracker]]
+  - [[Daily Tracker]]
 - [[Utils Panel]]
-  - Color Picker & Converter
-  - Password Generator
-  - QR Generator & Decoder
-  - Network Tools
+  - [[Color Picker & Converter]]
+  - [[Password Generator]]
+  - [[QR Generator & Decoder]]
+  - [[Network Tools]]
 - [[Settings Panel]]
 - [[Achievements Panel]]
 - [[Notifications Panel]]
